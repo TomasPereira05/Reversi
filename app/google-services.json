@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982973795834",
+    "project_id": "reversi-f3b2a",
+    "storage_bucket": "reversi-f3b2a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982973795834:android:bb065a321e64c9e90e2843",
+        "android_client_info": {
+          "package_name": "pdm.proj.reversi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpBB7isDLFiQbV4OwRfo_4vai_ywFm14A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
